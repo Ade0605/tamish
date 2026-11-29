@@ -4,7 +4,7 @@
 
 Please report security problems privately through GitHub:
 **[Report a vulnerability](https://github.com/Ade0605/tamish/security/advisories/new)**.
-Don't open a public issue for a security problem.
+You can also email **hello@tamish.app**. Don't open a public issue for a security problem.
 
 Tell us what you found, how to reproduce it, and what impact you think it has. We aim to reply within 5 working days and will keep you updated until it's fixed.
 
